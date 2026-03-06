@@ -2,7 +2,7 @@ import { useState, useRef } from "react";
 
 import Navbar from "./navbar.jsx";
 import Enscript from "./Enscript.jsx";
-import Home from "./home.jsx";
+import Home from "./Home.jsx";
 import Symmetric from "./Symmetric.jsx";
 import RSAApp from "./Symmetric.jsx";
 import AffineCipher from "./AffubeChiper.jsx";
